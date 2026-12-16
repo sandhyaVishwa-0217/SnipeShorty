@@ -1,0 +1,154 @@
+.home{
+    margin-top: 90px;
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.shortenProtectTrack ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    border: 1px solid #a399e881;
+    background-color: #241d51;
+    padding:0.2rem 1.3rem 0.3rem 1.7rem;
+    border-radius: 1rem;
+}
+
+.shortenProtectTrack ul li{
+    font-size: clamp(0.7rem,1vw,1rem);
+    font-weight: 500;
+    list-style-type: disc;
+    list-style-position: outside;
+    color:#b5acfd;
+    text-transform: uppercase;
+}
+
+li::marker {
+  color:#5479fd;
+}
+
+.headingContent{
+    margin-top: 0.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+}
+
+.coloredH1{
+    color:#507cfd;
+}
+.head{
+    font-size: clamp(1rem,3vw,1.7rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: clamp(3.6rem,3vw,5rem);
+}
+
+.headingContent p{
+    text-align: center;
+    color:#9493a7;
+    font-size: clamp(1rem,0.5vw,2rem)
+}
+
+.desktopBreak{
+    display: block;
+}
+
+.getStarted{
+    margin-top: 1rem;
+    padding:0.8rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    font-size: clamp(0.8rem,0.5vw,2rem);
+    background: #507cfd;
+    border:none;
+    color:white;
+    font-weight: 500;
+    border-radius: 1rem;
+    outline: none;
+    cursor: pointer;
+}
+
+.imgBox{
+    margin-top:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.homeimg{
+    width:90%;
+    background: transparent;
+    mix-blend-mode:lighten;
+
+}
+
+.features{
+    padding:1.5rem;
+    display: flex;
+    gap:1rem;
+}
+
+.featureItem{
+    padding:0.5rem 1rem;
+    border:1px solid #3a2e79;
+    background-color: #211b48;
+    border-radius: 1.5rem;
+    color:#c9c5e6;
+    display: flex;
+    gap:0.4rem;
+    font-size: clamp(1rem,1vw,1.5rem);
+}
+
+.featureIcon{
+    background-color: #3e6bf3;
+    padding: 1px 0.3rem ;
+    border-radius: 1rem;
+    box-sizing: border-box;
+    color:white;
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.557));
+}
+
+@media (max-width:768px) {
+    .head{
+        line-height: 2.5rem;
+    }
+    .home{
+        padding:15px;
+    }
+    .head1{
+        text-align: center;
+        line-height: clamp(3rem,4vw,5rem);
+    }
+    .features{
+        flex-direction: column;
+    }
+    .homeimg{
+        width: 100%;
+    }
+    .shortenProtectTrack ul{
+        gap:20px;
+    }
+    
+}
+
+@media (max-width:500px) {
+    .head{
+        line-height: 1.5rem;
+    }
+    .desktopBreak{
+        display: none;
+    }
+    .getStarted{
+        padding: 0.8rem 1.3rem;
+    }
+}

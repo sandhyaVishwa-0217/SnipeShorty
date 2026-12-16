@@ -1,0 +1,48 @@
+
+.togglePanel{
+    z-index: 10000;
+    background:
+  radial-gradient(circle at 20% 20%, #7652fa 0%, transparent 80%),
+  radial-gradient(circle at 80% 15%, #02ace5 0%, transparent 80%),
+  radial-gradient(circle at 20% 85%, #1f3cab 0%, transparent 80%),
+  radial-gradient(circle at 80% 85%, #105ccb 0%, transparent 80%),
+  #3d73ea;
+  border-radius: 7rem 2rem 2rem 7rem;
+
+}
+
+
+.RegisterPanel{
+    width: 390px;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+}
+
+.LoginPanel{
+    .RegisterPanel{
+    width: 400px;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+}
+}
+
+
+.profileIcon{
+    width:70px;
+    height:70px;
+    background:linear-gradient(to right , #76a0ec,#5b76eb);
+    border-radius: 50%;
+    display:flex ;
+    justify-content:   center ;
+    align-items: center;
+}
+
+
+
+ 

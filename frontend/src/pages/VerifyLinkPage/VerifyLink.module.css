@@ -1,0 +1,155 @@
+.BigContainer {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0b0f1f 0%, #141a2e 100%);
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+
+.Card {
+    width: 100%;
+    max-width: 400px;
+    background: #0f1528;
+    border: 1px solid rgba(82, 92, 168, 0.35);
+    border-radius: 1rem;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+    margin: auto;
+}
+
+.Title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0;
+}
+
+.Text {
+    font-size: 0.95rem;
+    color: #a8a8cc;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.SubText {
+    font-size: 0.85rem;
+    color: #7a7ad0;
+    margin: 0;
+}
+
+.Spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid rgba(82, 92, 168, 0.3);
+    border-top-color: #5252c6;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.IconSuccess {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(74, 224, 122, 0.12);
+    border: 2px solid #4ae07a;
+    color: #4ae07a;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.IconError {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(226, 74, 74, 0.12);
+    border: 2px solid #e24a4a;
+    color: #e24a4a;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.Btn {
+    margin-top: 0.5rem;
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #4a4ae0;
+    border: 1px solid rgba(82, 92, 168, 0.5);
+    border-radius: 0.7rem;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.Btn:hover {
+    background-color: #3838c4;
+}
+
+.Btn:active {
+    transform: scale(0.99);
+}
+
+@media (max-width: 800px) {
+    .BigContainer {
+        padding: 1rem;
+    }
+
+    .Card {
+        max-width: 340px;
+        padding: 1.75rem 1.25rem;
+        border-radius: 0.8rem;
+    }
+
+    .Title {
+        font-size: 1.25rem;
+    }
+
+    .Text {
+        font-size: 0.85rem;
+    }
+
+    .SubText {
+        font-size: 0.8rem;
+    }
+
+    .Spinner {
+        width: 40px;
+        height: 40px;
+        border-width: 3px;
+    }
+
+    .IconSuccess,
+    .IconError {
+        width: 54px;
+        height: 54px;
+        font-size: 1.6rem;
+    }
+
+    .Btn {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+        border-radius: 0.5rem;
+    }
+}

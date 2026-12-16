@@ -1,0 +1,182 @@
+.BigContainer {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0b0f1f 0%, #141a2e 100%);
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+
+.Container {
+    width: 100%;
+    max-width: 400px;
+    background: #0f1528;
+    border: 1px solid rgba(82, 92, 168, 0.35);
+    border-radius: 1rem;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+    margin: auto;
+}
+
+.textcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.textcontainerh1 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin: 0;
+}
+
+.Account {
+    color: #5252c6;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.message p {
+    color: #a8a8cc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+}
+
+.Label {
+    color: #cfcfe8;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.Form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.FormInput {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background-color: #0c0f20;
+    border: 1px solid rgba(82, 92, 168, 0.5);
+    border-radius: 0.7rem;
+    color: #fff;
+    font-size: 0.95rem;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.FormInput::placeholder {
+    color: #7a7ad0;
+    opacity: 1;
+}
+
+.FormInput:focus {
+    border-color: #6a6ad6;
+    box-shadow: 0 0 0 2px rgba(106, 106, 214, 0.25);
+}
+
+.FormInput:-webkit-autofill,
+.FormInput:-webkit-autofill:hover,
+.FormInput:-webkit-autofill:focus,
+.FormInput:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #0c0f20 inset;
+    box-shadow: 0 0 0 1000px #0c0f20 inset;
+    -webkit-text-fill-color: #fff;
+    caret-color: #fff;
+}
+
+.btn {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #4a4ae0;
+    border: 1px solid rgba(82, 92, 168, 0.5);
+    border-radius: 0.7rem;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    background-color: #3838c4;
+}
+
+.btn:active {
+    transform: scale(0.99);
+}
+
+.backToLogin {
+    color: #8b8bd6;
+    font-size: 0.9rem;
+    text-align: center;
+    cursor: pointer;
+    margin: 0;
+    transition: color 0.2s ease;
+}
+
+.backToLogin:hover {
+    color: #b0b0e8;
+    text-decoration: underline;
+}
+
+.break {
+    display: inline;
+}
+
+@media (max-width: 800px) {
+    .BigContainer {
+        padding: 1rem;
+    }
+
+    .Container {
+        max-width: 340px;
+        padding: 1.75rem 1.25rem;
+        border-radius: 0.8rem;
+    }
+
+    .textcontainerh1 {
+        font-size: 1.35rem;
+    }
+
+    .message p {
+        font-size: 0.85rem;
+    }
+
+    .Label {
+        font-size: 0.85rem;
+    }
+
+    .FormInput {
+        padding: 0.7rem 0.9rem;
+        font-size: 0.9rem;
+        border-radius: 0.5rem;
+    }
+
+    .btn {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+        border-radius: 0.5rem;
+    }
+
+    .backToLogin {
+        font-size: 0.85rem;
+    }
+
+    .break {
+        display: none;
+    }
+}

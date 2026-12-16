@@ -1,0 +1,312 @@
+
+.CreditSystemSection {
+  width: 100%;
+  padding: 65px 20px;
+  display: flex;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.pricingContainer {
+  width: 90%;
+  max-width: 1100px;
+}
+
+
+.heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.eyebrow,
+.freeLabel,
+.referralLabel {
+  display: inline-block;
+  color: #b5acfd;
+  font-size: clamp(0.7rem, 1vw, 0.85rem);
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.heading h2 {
+  color: #fff;
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 14px 0;
+  text-align: center;
+}
+
+.heading h2 span {
+  color: #718bff;
+}
+
+.heading p {
+  color: #9493a7;
+  font-size: clamp(0.85rem, 1vw, 1rem);
+  line-height: 1.7;
+  max-width: 540px;
+  margin: auto;
+}
+
+
+.freeCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 30px;
+  border: 1px solid #456cdb70;
+  border-top: 2px solid #456cdb;
+  border-radius: 14px;
+  background: #161621;
+  box-shadow: 0 2px 12px #416fdb25;
+  margin-bottom: 40px;
+  transition: 0.3s ease;
+}
+
+.freeCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 18px #416fdb35;
+}
+
+.freeCard h3 {
+  color: #fff;
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  font-weight: 650;
+  margin: 10px 0;
+}
+
+.freeCard p {
+  color: #9493a7;
+  font-size: clamp(0.8rem, 1vw, 0.95rem);
+  line-height: 1.7;
+  max-width: 480px;
+}
+
+.freeCredit {
+  min-width: 115px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 12px;
+  border: 1px solid #483b87;
+  background: #241d51;
+}
+
+.freeCredit strong {
+  color: #8da3ff;
+  font-size: 2.4rem;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.freeCredit span {
+  color: #b5acfd;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+
+.subHeading {
+  color: #fff;
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  font-weight: 650;
+  margin-bottom: 18px;
+}
+
+.usageGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.usageCard {
+  padding: 22px;
+  border: 1px solid #272731;
+  border-top: 2px solid #456cdb;
+  border-radius: 14px;
+  background: #161621;
+  box-shadow: 0 1px 10px #416fdb30;
+  transition: all 0.3s ease;
+}
+
+.usageCard:hover {
+  transform: translateY(-5px);
+  border-color: #456cdb;
+  box-shadow: 0 5px 18px #416fdb40;
+}
+
+.cardIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background: #3b3564;
+  border: 1px solid #483b87;
+  color: #b5acfd;
+  font-size: 1.2rem;
+  margin-bottom: 17px;
+}
+
+.usageCard h4 {
+  color: #fff;
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  font-weight: 650;
+  margin-bottom: 9px;
+}
+
+.usageCard p {
+  color: #9b9aae;
+  font-size: clamp(0.8rem, 1vw, 0.9rem);
+  line-height: 1.65;
+  min-height: 45px;
+}
+
+.creditValue {
+  color: #8da3ff;
+  font-size: 1.8rem;
+  font-weight: 750;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #272731;
+}
+
+.creditValue span {
+  color: #9b9aae;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+
+.referralSection {
+  margin-top: 40px;
+  padding: 28px;
+  border: 1px solid #483b87;
+  border-radius: 15px;
+  background: #171528;
+  box-shadow: 0 1px 10px #7252c020;
+}
+
+.referralSection h3 {
+  color: #fff;
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  font-weight: 650;
+  margin: 10px 0;
+}
+
+.referralSection p {
+  color: #a1a0b7;
+  font-size: clamp(0.8rem, 1vw, 0.95rem);
+  line-height: 1.7;
+}
+
+.rewardGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.rewardCard {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #39365b;
+  border-radius: 12px;
+  background: #211e3a;
+  transition: 0.3s ease;
+}
+
+.rewardCard:hover {
+  transform: translateY(-4px);
+  border-color: #718bff;
+}
+
+.rewardCard strong {
+  color: #8fa2ff;
+  font-size: 2.1rem;
+  font-weight: 750;
+}
+
+.rewardCard span {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 650;
+  margin: 5px 0;
+}
+
+.rewardCard small {
+  color: #9c9bb3;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+
+@media (max-width: 900px) {
+  .usageGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .CreditSystemSection {
+    padding: 50px 15px;
+  }
+
+  .pricingContainer {
+    width: 100%;
+  }
+
+  .freeCard {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 550px) {
+  .heading {
+    margin-bottom: 28px;
+  }
+
+  .freeCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .freeCredit {
+    width: 100%;
+  }
+
+  .usageGrid,
+  .rewardGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .usageCard p {
+    min-height: auto;
+  }
+
+  .referralSection {
+    padding: 22px;
+  }
+}
+
+.cardIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background: #3b3564;
+  border: 1px solid #483b87;
+  color: #b5acfd;
+  font-size: 1.1rem;
+  margin-bottom: 17px;
+}

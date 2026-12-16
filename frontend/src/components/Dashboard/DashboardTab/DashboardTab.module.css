@@ -1,0 +1,484 @@
+.DashboardTab {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+.card {
+  padding: 20px 10px;
+  background-color: #0b1028;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  border-radius: 15px;
+  border: 1px solid #232d5b;
+  font-size: clamp(0.76rem, 1.5vw, 0.86rem);
+}
+
+.iconBox {
+  padding: 8px 10px;
+  background-color: #1b173d;
+  border: 1px solid #193061;
+  border-radius: 15px;
+  color: #c084fc;
+}
+
+.Details {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  font-size: clamp(0.76rem, 1.5vw, 0.86rem);
+  background-color: #0a0f26;
+  border-radius: 10px;
+  border: 1px solid #161f47;
+  align-items: center;
+}
+
+.Details > p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+  font-weight: 700;
+  color: #fff;
+}
+
+.Details .CreateShortUrl .CreateShortUrlh3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+  font-weight: 700;
+  color: #fff;
+}
+
+.Details .CreateShortUrl p {
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  text-align: start;
+  font-weight: 500;
+  margin-top: 10px;
+  color: #94a3b8;
+}
+
+.icon {
+  margin-right: 0;
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  color: #efdb22;
+}
+
+.Credit_Cost {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.pill {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+  background-color: #0a0f26;
+  border: 1px solid #172b5e;
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+ 
+}
+
+.pillblue {
+  color: #56a5fa;
+}
+
+.pillpink {
+  color: #c084dc;
+}
+
+.pillyellow {
+  color: #efdb22;
+}
+
+.pillgreen {
+  color: #34d38c;
+}
+
+.purple {
+  color: #c084fc;
+}
+
+.btn {
+  padding: clamp(4px, 0.6vw, 5px) clamp(12px, 2vw, 20px);
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  background-color: #3e51e7;
+  color: white;
+  font-size: clamp(0.76rem, 1.5vw, 0.86rem);
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 2;
+  gap: 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.MyUrlBox {
+  flex-direction: column;
+}
+
+.MyUrlList {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.MyUrlTopheading {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+}
+
+.MyUrlTopheading h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+  font-weight: 700;
+  color: #fff;
+}
+
+.MyUrlSearchBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #121b42;
+  border: 1px solid #19224d;
+  padding: 5px 20px;
+  border-radius: 15px;
+}
+
+.SearchInput {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: white;
+  font-size: clamp(0.76rem, 1.5vw, 0.86rem);
+}
+
+.titleInfo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.titleInfo h3 {
+  margin: 0;
+  font-size: clamp(0.86rem, 1.7vw, 0.96rem);
+  font-weight: 700;
+  color: #fff;
+}
+
+.protected {
+  display: flex;
+  gap: 5px;
+  padding: 2px 10px;
+  background-color: #2b1e51;
+  border-radius: 10px;
+  border: 1px solid #502f82;
+  color: #d8b4fe;
+  font-size: clamp(0.66rem, 1.4vw, 0.76rem);
+}
+
+.shorturl {
+  color: #718cf8;
+}
+
+.UrlsInfo {
+  color: #94a3ab;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+}
+
+.info {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+.LinkCard {
+  border: 1px solid #202b59;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.red {
+  color: #ab535e;
+}
+
+.icons {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.actionIcons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.LinkCardIcon {
+  padding: 6px;
+  background-color: #0f1638;
+  border: 1px solid #20265d;
+  border-radius: 10px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  cursor: pointer;
+  font-size: 28px;
+}
+
+.totalclicks {
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.totalclicks h3,
+.totalclicks p {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.totalclicks h3 {
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  font-weight: 700;
+}
+
+.totalclicks p {
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  margin-top: 2px;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .Details {
+    gap: 10px;
+    justify-content: space-between;
+    align-items: start;
+    padding: 30px 10px;
+  }
+
+  .Credit_Cost {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: flex-end;
+  }
+
+  .MyUrlTopheading {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .LinkCard {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .icons {
+    width: 100%;
+    padding: 10px 0 0 0;
+    justify-content: space-between;
+  }
+
+  .LinkCardIcon {
+    font-size: 20px;
+    padding: 3px;
+  }
+
+  .info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 5px;
+  }
+
+  .titleInfo {
+    justify-content: space-between;
+  }
+
+  .MyUrlList {
+    padding: 0;
+  }
+}
+
+@media (max-width: 426px) {
+  .card {
+    padding: 10px;
+  }
+
+  .SearchInput {
+    padding: 6px;
+    border-radius: 2px;
+    font-size: clamp(0.76rem, 1.5vw, 0.86rem);
+  }
+
+  .Details {
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 10px;
+  }
+
+  .Credit_Cost {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+  }
+
+  .CreateShortUrl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .LinkCard {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .info {
+    gap: 10px;
+  }
+
+  .titleInfo {
+    gap: 0;
+  }
+
+  .protected {
+    font-size: clamp(0.66rem, 1.4vw, 0.76rem);
+  }
+
+  .totalclicks {
+    font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  }
+
+  .LinkCardIcon {
+    font-size: 20px;
+  }
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modal {
+  width: 100%;
+  max-width: 340px;
+  background: #14163a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 22px;
+  text-align: left;
+}
+
+.modalTitle {
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.modalText {
+  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  color: #a0a3c4;
+  margin-bottom: 20px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cancelBtn,
+.deleteBtn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: clamp(0.76rem, 1.5vw, 0.86rem);
+  cursor: pointer;
+  color: #fff;
+}
+
+.cancelBtn {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.cancelBtn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.deleteBtn {
+  background: #264adc;
+}
+
+.deleteBtn:hover {
+  background: #4f72ff;
+}

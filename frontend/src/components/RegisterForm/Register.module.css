@@ -1,0 +1,199 @@
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #0b0f1f inset;
+    box-shadow: 0 0 0 1000px #0b0f1f inset;
+    -webkit-text-fill-color: #fff;
+    caret-color: #fff;
+}
+
+.RegisterContainer {
+    padding: 2rem 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    z-index: 2;
+}
+
+.heading {
+    text-align: center;
+}
+
+.headingh1 {
+    font-size: 1.5rem;
+}
+
+.headpara {
+    font-size: 1rem;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1rem;
+}
+
+.icons {
+    padding: 0.8rem 2rem;
+    background-color: #0c0f20;
+    outline: none;
+    border: 1px solid rgba(30, 72, 241, 0.642);
+    ;
+    color: white;
+    border-radius: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.or {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.or::before,
+.or::after {
+    content: "";
+    height: 1px;
+    background-color: rgba(30, 72, 241, 0.642);
+    ;
+    flex: 1;
+}
+
+.input {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #0c0f20;
+    outline: none;
+    border: 1px solid rgba(30, 72, 241, 0.642);
+    border-radius: 0.7rem;
+    font-size: clamp(0.9rem, 1vw, 1.2rem);
+    color:white;
+}
+
+.inputError {
+    border: 1px solid rgba(45, 41, 255, 0.642);
+}
+
+.errorText{
+    font-size: 0.6rem;
+}
+
+.submitbtn {
+    border-radius: 0.7rem;
+    font-size: clamp(0.9rem, 1vw, 1.2rem);
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    background-color: #4242e4;
+    color: white;
+}
+
+.icons{
+    padding:0.6rem 2rem;
+}
+
+.icons:hover {
+    cursor: pointer;
+}
+
+.registerbottom {
+    text-align: center;
+}
+
+.extraClass{
+    color:#5252c6;
+}
+
+.submitbtn:hover {
+    cursor: pointer;
+}
+
+.signUp {
+    color: blue;
+}
+
+
+.signUp:hover {
+    cursor: pointer;
+}
+
+.passwordWrapper {
+    position: relative;
+}
+
+.eyeIcon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color:#5252c6;
+    display: flex;
+    align-items: center;
+}
+
+.passwordWrapper .input {
+    padding-right: 40px;
+}
+
+.input::placeholder {
+    color: #5252c6;
+    opacity: 1;
+}
+
+@media (max-width:800px) {
+    .RegisterContainer {
+        padding: 20px;
+        border-radius: none;
+    }
+
+    .headingh1 {
+        font-size: 1.1rem;
+    }
+
+    .input,
+    .submitbtn,
+    .or ,.registerbottom{
+        font-size: 0.85rem;
+    }
+
+    .icons,
+    .input,
+    .submitbtn {
+        border-radius: 0.5rem;
+        border: 1px solid rgba(30, 72, 241, 0.642);
+    }
+
+    .input {
+        padding: 10px;
+        border-radius: 0.5rem;
+    }
+
+    .inputError {
+    border: 1px solid rgba(45, 41, 255, 0.642);
+}
+
+    .submitbtn {
+        border-radius: 0.5rem;
+    }
+    .icons{
+        padding:8px 19px;
+    }
+    .iconName{
+        font-size: 0.75rem;
+    }
+
+}
+

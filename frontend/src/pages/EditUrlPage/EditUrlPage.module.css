@@ -1,0 +1,255 @@
+.BigContainer {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #070914;
+  padding: 40px 16px;
+  box-sizing: border-box;
+}
+
+.Container {
+  width: 100%;
+  max-width: 420px;          
+  background-color: #0a0f26;
+  border: 1px solid #161f47;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  box-sizing: border-box;
+}
+
+.textcontainer {
+  width: 100%;
+}
+
+.textcontainerh1 {
+  font-size: clamp(1.05rem, 2vw, 1.4rem);
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.Account {
+  color: #7c8cf8;
+}
+
+.message {
+  margin-top: 16px;
+  position: relative;
+}
+
+.Form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Form > p {
+  text-align: center;
+  color: #94a3ab;
+  font-size: clamp(0.72rem, 0.9vw, 0.88rem);
+  margin-bottom: 2px;
+}
+
+.InputField {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.InputField label {
+  font-size: clamp(0.7rem, 0.9vw, 0.85rem);
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.FormInput {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1px solid #1c2650;
+  background-color: #0f1638;
+  color: #ffffff;
+  font-size: clamp(0.8rem, 0.95vw, 0.92rem);
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.FormInput:focus {
+  border-color: #4d44f9;
+  box-shadow: 0 0 0 3px rgba(77, 68, 249, 0.2);
+}
+
+.FormInput::placeholder {
+  color: #5a6480;
+}
+
+.checkeBoxContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  background-color: #0f1638;
+  border: 1px solid #1c2650;
+  border-radius: 9px;
+  font-size: clamp(0.72rem, 0.9vw, 0.85rem);
+  color: #cbd5e1;
+}
+
+.checkBoxInput {
+  width: 16px;
+  height: 16px;
+  accent-color: #4d44f9;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 9px;
+  background-color: #3e51e7;
+  color: #ffffff;
+  font-size: clamp(0.82rem, 0.95vw, 0.92rem);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background-color: #4d44f9;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.backToLogin {
+  text-align: center;
+  margin-top: 14px;
+  color: #7c8cf8;
+  font-size: clamp(0.72rem, 0.9vw, 0.85rem);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.backToLogin:hover {
+  color: #a5b0ff;
+  text-decoration: underline;
+}
+
+.loaderOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(10, 15, 38, 0.7);
+  border-radius: 12px;
+  z-index: 10;
+}
+
+
+@media (min-width: 769px) {
+  .Container {
+    max-width: 430px;
+    padding: 30px 26px;
+  }
+}
+
+
+@media (min-width: 427px) and (max-width: 768px) {
+  .BigContainer {
+    padding: 28px 18px;
+  }
+
+  .Container {
+    max-width: 400px;
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 426px) {
+  .BigContainer {
+    padding: 16px 12px;
+    align-items: flex-start;
+  }
+
+  .Container {
+    max-width: 100%;
+    padding: 18px 14px;
+    border-radius: 12px;
+  }
+
+  .textcontainerh1 {
+    font-size: 1.05rem;
+  }
+
+  .message {
+    margin-top: 12px;
+  }
+
+  .Form {
+    gap: 10px;
+  }
+
+  .FormInput {
+    padding: 9px 10px;
+    font-size: 0.82rem;
+    border-radius: 8px;
+  }
+
+  .InputField label {
+    font-size: 0.72rem;
+  }
+
+  .checkeBoxContainer {
+    padding: 8px 10px;
+    font-size: 0.72rem;
+    border-radius: 8px;
+  }
+
+  .checkBoxInput {
+    width: 15px;
+    height: 15px;
+  }
+
+  .btn {
+    padding: 9px;
+    font-size: 0.82rem;
+    border-radius: 8px;
+  }
+
+  .backToLogin {
+    margin-top: 12px;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .Container {
+    padding: 16px 12px;
+  }
+
+  .FormInput {
+    padding: 8px 9px;
+    font-size: 0.78rem;
+  }
+
+  .btn {
+    padding: 8px;
+    font-size: 0.78rem;
+  }
+}

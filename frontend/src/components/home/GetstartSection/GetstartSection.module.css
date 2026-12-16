@@ -1,0 +1,133 @@
+.GetstartSection{
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding:20px;
+}
+
+.shortenProtectTrack ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    border: 1px solid #a399e881;
+    background-color: #241d51;
+    padding:0.2rem 1.3rem 0.3rem 1.7rem;
+    border-radius: 1rem;
+}
+
+.shortenProtectTrack ul li{
+    font-size: clamp(0.7rem,1vw,1rem);
+    font-weight: 500;
+    list-style-type: disc;
+    list-style-position: outside;
+    color:#b5acfd;
+    text-transform: uppercase;
+}
+
+li::marker {
+  color:#5479fd;
+}
+
+.headingContent{
+    margin-top: 0.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+}
+
+.coloredH1{
+    color:#507cfd;
+    font-family: "DM Serif Display", serif;;
+}
+
+.head1{
+    font-size: clamp(1.5rem,3vw,3rem);
+    text-align: center;
+}
+
+
+.headingContent p{
+    text-align: center;
+    color:#9493a7;
+    font-size: clamp(1rem,0.5vw,2rem)
+}
+
+.desktopBreak{
+    display: block;
+}
+
+.getStartedContainer{
+    width: 100%;
+    padding:2rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.stepBox{
+    width:300px;
+    height:200px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding:20px;
+    background:linear-gradient(145deg,#7a5dfad1 0%,#5360e8 50%,#3e8afe 100%);
+    box-shadow: 3px 4px 10px #416fdbc0;
+    /* border:1px solid #3f3f9c; */
+    gap:10px;
+}
+
+.coveredcontainer{
+    padding:5px;
+    background-color: #2b1a76;
+    border-radius: 50%;
+    /* box-shadow: 3px 3px 60px #01010c; */
+    box-shadow:
+    0 15px 25px rgba(0, 0, 0, 0.45),
+    0 10px 22px rgba(65, 90, 220, 0.28);
+    
+}
+
+.stepNo{
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    color:#b1a7f6;
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    background-color: #241d51;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:1px solid #8975ef;
+    
+
+}
+
+.stepHeading{
+    margin-top:10px;
+    font-size:clamp(1rem,1.3vw,1.3rem);
+}
+
+.stepDetail{
+    font-size: clamp(0.7rem,1vw,1rem);
+    text-align: center;
+}
+
+@media (max-width:650px) {
+    .getStartedContainer{
+        flex-direction: column;
+    }
+    .stepBox{
+        width:100%;
+        max-width: 300px;
+        height: 200px;
+    }
+}

@@ -1,0 +1,259 @@
+.Store {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: clamp(0.8rem, 1.7vw, 0.92rem);
+}
+
+.Store *,
+.Store *::before,
+.Store *::after {
+  box-sizing: border-box;
+}
+
+.StoreHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #0a0f26;
+  border: 1px solid #161f47;
+  border-radius: 14px;
+}
+
+.StoreHeader h3 {
+  margin: 0 0 2px;
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  color: #fff;
+}
+
+.StoreHeader p {
+  margin: 0;
+  font-size: clamp(0.75rem, 1.6vw, 0.88rem);
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+.headerIcon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  color: #fbbf24;
+  font-size: 1.1rem;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background-color: #0a0f26;
+  border: 1px solid #161f47;
+  border-radius: 14px;
+}
+
+.cardPopular {
+  padding-top: 26px;
+  background-color: #0c1131;
+  border: 2px solid #6366f1;
+  box-shadow: 0 0 24px rgba(99, 102, 241, 0.25);
+}
+
+.popularBadge {
+  position: absolute;
+  top: -1px;
+  right: 16px;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7c3aed, #9333ea);
+  color: #fff;
+  font-size: clamp(0.65rem, 1.4vw, 0.75rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.popularBadge svg {
+  color: #fb923c;
+}
+
+.tag {
+  align-self: flex-start;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: clamp(0.65rem, 1.4vw, 0.75rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tagStarter {
+  color: #3b82f6;
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.tagPro {
+  color: #c4b5fd;
+  background-color: rgba(124, 77, 255, 0.2);
+  border-color: rgba(124, 77, 255, 0.5);
+}
+
+.tagUltra {
+  color: #10b981;
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.price {
+  margin: 10px 0 8px;
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  font-weight: 800;
+  color: #fff;
+}
+
+.creditsRow {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #161f47;
+}
+
+.creditsNum {
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  font-weight: 800;
+  line-height: 1;
+  color: #fbbf24;
+}
+
+.creditsText {
+  font-size: clamp(0.75rem, 1.6vw, 0.88rem);
+  color: #94a3b8;
+}
+
+.giftPill {
+  align-self: center;
+  padding: 1px 7px;
+  border-radius: 5px;
+  background-color: rgba(124, 77, 255, 0.22);
+  color: #c4b5fd;
+  font-size: clamp(0.65rem, 1.4vw, 0.75rem);
+  font-weight: 700;
+}
+
+.features {
+  list-style: none;
+  margin: 12px 0 16px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(0.75rem, 1.6vw, 0.88rem);
+  color: #dbe0ff;
+}
+
+.check {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  color: #10b981;
+}
+
+.buyBtn {
+  margin-top: auto;
+  width: 100%;
+  height: 34px;
+  border: 1px solid #1c2556;
+  border-radius: 8px;
+  background-color: #111736;
+  color: #fff;
+  font-size: clamp(0.75rem, 1.6vw, 0.88rem);
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.buyBtn:hover {
+  border-color: #3e51e7;
+  background-color: #161d45;
+}
+
+.buyBtnPrimary {
+  border: none;
+  background: linear-gradient(90deg, #2563eb, #4f46e5);
+}
+
+.buyBtnPrimary:hover {
+  background: linear-gradient(90deg, #3b73f0, #6258f0);
+}
+
+.buyBtn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 860px) {
+  .plans {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .cardPopular {
+    padding-top: 16px;
+  }
+
+  .buyBtn {
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Store {
+    gap: 12px;
+  }
+
+  .StoreHeader {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  .headerIcon {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .cardPopular {
+    padding-top: 18px;
+  }
+}
