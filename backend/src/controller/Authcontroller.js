@@ -123,17 +123,11 @@ export const register = async (req, res) => {
 
     const token = crypto.randomBytes(32).toString("hex");
 
-    const hashedToken = crypto
-      .createHash("sha256")
-      .update(token)
-      .digest("hex");
+    const hashedToken = crypto.createHash("sha256").update(token).digest("hex");
 
     const otp = crypto.randomInt(100000, 1000000).toString();
 
-    const hashedOtp = crypto
-      .createHash("sha256")
-      .update(otp)
-      .digest("hex");
+    const hashedOtp = crypto.createHash("sha256").update(otp).digest("hex");
 
     await EmailVerify.create(
       [
@@ -211,6 +205,12 @@ export const login = async (req, res) => {
         message: "first verify your email then come",
       });
     }
+    if (!existuser.password) {
+  return res.status(400).json({
+    success: false,
+    message: "Please continue with Google login",
+  });
+}
     const verifyingpassword = await verifyhashpassword(
       existuser.password,
       password,
@@ -226,13 +226,15 @@ export const login = async (req, res) => {
     const accesstokenAge = {
       httpOnly: true,
       secure: true,
-       sameSite: "none",
-      maxAge:15 * 60 * 1000,
+      sameSite: "lax",
+      path: "/",
+      maxAge: 15 * 60 * 1000,
     };
     const refreshTokenAge = {
       httpOnly: true,
       secure: true,
-       sameSite: "none",
+      sameSite: "lax",
+      path: "/",
       maxAge: 7 * 24 * 60 * 60 * 1000,
     };
 
@@ -312,13 +314,15 @@ export const refreshToken = async (req, res) => {
     const accesstokenAge = {
       httpOnly: true,
       secure: true,
-       sameSite: "none",
+      sameSite: "lax",
+      path: "/",
       maxAge: 15 * 60 * 1000,
     };
     const refreshTokenAge = {
       httpOnly: true,
       secure: true,
-       sameSite: "none",
+      sameSite: "lax",
+      path: "/",
       maxAge: 7 * 24 * 60 * 60 * 1000,
     };
 
@@ -353,8 +357,15 @@ export const logout = async (req, res) => {
     req.user.refreshToken = null;
     await req.user.save();
 
-    res.clearCookie("accessToken");
-    res.clearCookie("refreshToken");
+    const cookieOptions = {
+  httpOnly: true,
+  secure: true,
+  sameSite: "lax",
+  path: "/",
+};
+
+res.clearCookie("accessToken", cookieOptions);
+res.clearCookie("refreshToken", cookieOptions);
 
     return res.status(200).json({
       message: "logout successful",
@@ -377,10 +388,7 @@ export const verifyEmail = async (req, res) => {
       });
     }
 
-    const hashedToken = crypto
-      .createHash("sha256")
-      .update(token)
-      .digest("hex");
+    const hashedToken = crypto.createHash("sha256").update(token).digest("hex");
 
     session = await mongoose.startSession();
     session.startTransaction();
@@ -463,10 +471,7 @@ export const verifyEmail = async (req, res) => {
       );
     }
 
-    await EmailVerify.deleteOne(
-      { _id: existToken._id },
-      { session },
-    );
+    await EmailVerify.deleteOne({ _id: existToken._id }, { session });
 
     await session.commitTransaction();
 
@@ -597,10 +602,7 @@ export const verifyEmailOtp = async (req, res) => {
       );
     }
 
-    await EmailVerify.deleteOne(
-      { _id: record._id },
-      { session },
-    );
+    await EmailVerify.deleteOne({ _id: record._id }, { session });
 
     await session.commitTransaction();
 

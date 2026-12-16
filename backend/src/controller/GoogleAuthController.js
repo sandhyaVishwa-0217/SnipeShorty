@@ -277,12 +277,12 @@ export const googleCallback = async (req, res) => {
     user.refreshToken = await hashPassword(refreshToken);
     await user.save();
 
-    const isProduction = process.env.NODE_ENV === "production";
+   
 
     const cookieOptions = {
       httpOnly: true,
-      secure: isProduction,
-        sameSite: "none",
+      secure: true,
+        sameSite: "lax",
       path: "/",
     };
 

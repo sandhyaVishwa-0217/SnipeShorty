@@ -107,9 +107,9 @@ const Login = ({ handlePanelMoveRight, LoginRef }) => {
     const backendURL = import.meta.env.VITE_BACKEND_URL;
 
     const googleAuthURL = new URL(
-      "/auth/google",
-      backendURL
-    );
+  "/api/auth/google",
+  window.location.origin
+);
 
     if (referralCode) {
       googleAuthURL.searchParams.set("ref", referralCode);
