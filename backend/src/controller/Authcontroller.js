@@ -226,13 +226,13 @@ export const login = async (req, res) => {
     const accesstokenAge = {
       httpOnly: true,
       secure: true,
-      sameSite: "strict",
+       sameSite: "none",
       maxAge:15 * 60 * 1000,
     };
     const refreshTokenAge = {
       httpOnly: true,
       secure: true,
-      sameSite: "strict",
+       sameSite: "none",
       maxAge: 7 * 24 * 60 * 60 * 1000,
     };
 
@@ -312,13 +312,13 @@ export const refreshToken = async (req, res) => {
     const accesstokenAge = {
       httpOnly: true,
       secure: true,
-      sameSite: "strict",
+       sameSite: "none",
       maxAge: 15 * 60 * 1000,
     };
     const refreshTokenAge = {
       httpOnly: true,
       secure: true,
-      sameSite: "strict",
+       sameSite: "none",
       maxAge: 7 * 24 * 60 * 60 * 1000,
     };
 
